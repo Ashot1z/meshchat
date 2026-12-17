@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# логи и артефакты тестов (могут содержать метаданные трафика)
+logs/
+capture/
+*.db
+*.sqlite3
+wiretap_capture.txt
+
+# служебные файлы
+_*.py
+.DS_Store
