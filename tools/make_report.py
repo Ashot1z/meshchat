@@ -1,8 +1,8 @@
 """Генерация PDF-отчёта по лабораторной работе.
 
 Собирает «скриншоты» консолей узлов из результатов прогона
-capture\*.txt (демо demo\run_demo.ps1), рендерит их в PNG в стиле
-терминала (docs\) и строит PDF-отчёт (docs\otchet.pdf).
+capture/*.txt (демо demo/run_demo.ps1), рендерит их в PNG в стиле
+терминала (docs/) и строит PDF-отчёт (docs/otchet.pdf).
 
 Запуск:  python tools\make_report.py [--repo-url URL]
 """
